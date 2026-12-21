@@ -13,7 +13,6 @@ I'm a developer in Pune, India. I build AI tools and trading systems for the Ind
 | Project | What it is | Built with |
 |---|---|---|
 | [NSE India client](https://github.com/prateeekphukar/mcp-server-nse-minimix) | Async client for NSE indices, futures and option chains. MCP server in progress | Python |
-| [OBstats](https://github.com/prateeekphukar/OBstats) | Options trading bot with backtesting, risk checks and a live dashboard | Python, Flask |
 | [MemeScout](https://github.com/prateeekphukar/meme-coin-backend) | API for ranking meme coins. A learning project on sample data | TypeScript, NestJS, PostgreSQL |
 
 ## 📫 Find me
