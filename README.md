@@ -2,6 +2,8 @@
 
 I'm a developer in Pune, India. I build AI tools and trading systems for the Indian markets, mostly in Python, TypeScript and Kotlin.
 
+**Open to AI engineering roles and freelance projects.** [Message me on LinkedIn](https://www.linkedin.com/in/pratikfulkar/).
+
 ## 🚀 AiMoni
 
 **See your Claude and ChatGPT limits before you hit them.** AiMoni shows your 5-hour and weekly usage on Android, iPhone, Windows, macOS, Linux and the web, with pace forecasts, alerts and a home-screen widget. Free and open source.
@@ -17,4 +19,4 @@ I'm a developer in Pune, India. I build AI tools and trading systems for the Ind
 
 ## 📫 Find me
 
-[X / Twitter](https://x.com/prateeek8) · [AiMoni issues and ideas](https://github.com/prateeekphukar/AiMoni/issues)
+[LinkedIn](https://www.linkedin.com/in/pratikfulkar/) · [X / Twitter](https://x.com/prateeek8) · [AiMoni issues and ideas](https://github.com/prateeekphukar/AiMoni/issues)
